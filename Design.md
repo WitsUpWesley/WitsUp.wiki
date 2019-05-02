@@ -2,4 +2,4 @@
 
 ![Design](https://user-images.githubusercontent.com/47978328/57071179-eb20a900-6cd9-11e9-8541-482faa80e836.jpg)
 
-This is the UI design of the app and each activity within the app. Each screen has arrows showing how they link to the others up to Sprint2.
+This is the UI design of the app and each activity within the app. Each screen has arrows showing how they link to the others up to Sprint3.
