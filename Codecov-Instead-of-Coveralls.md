@@ -1,4 +1,4 @@
-Both Coveralls and Codecov are types of code coverage representation. We used Codecov as it is more stable then Coveralls, better UI than Coveralls, has github integration, good diagrams representing the coverage and most importantly it is easier to setup with an android application like the one we are using for our project 
+Both Coveralls and Codecov are types of code coverage representation. We used Codecov as it is more stable then Coveralls, better UI than Coveralls, has github integration, good diagrams representing the coverage, shows how many lines are covered and most importantly it is easier to setup with an android application like the one we are using for our project 
 
 ![codecov](https://user-images.githubusercontent.com/47978328/57198282-39030e80-6f71-11e9-88c4-4fd67e840574.png)
 <img width="1164" alt="adc63a0-Screen_Shot_2016-08-20_at_11 21 52_AM" src="https://user-images.githubusercontent.com/47978328/57198283-39030e80-6f71-11e9-9bbc-9575753bb5e3.png">
