@@ -7,6 +7,6 @@ The High Level Sections that we have are the actors, which are the lecturers ans
 **Physical View:** The Diagram is a Deployment Diagram shows the devices used in the system we have created. It refers to the way in which the data (Android) is physically stored and processed in the Firebase storage and SQL database.
 ![Deployment](https://user-images.githubusercontent.com/47978328/58668600-b3893900-8339-11e9-886e-36d4cd2918f1.PNG)
 
-**Physical View:** The Diagram is an Activity Diagram. It explains the system processes and how they communicate with each other. It shows message flow from one activity to another.
+**Process View:** The Diagram is an Activity Diagram. It explains the system processes and how they communicate with each other. It shows message flow from one activity to another.
 ![Activity](https://user-images.githubusercontent.com/47978328/58668602-b4ba6600-8339-11e9-9f5b-08b2b0b750b6.PNG)
 
