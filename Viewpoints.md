@@ -1,0 +1,2 @@
+**High Level Sections**
+The High Level Sections that we have are the actors, which are the lecturers ans students, as well as the Firebase and Lamp SQL databases. The Lecturer as access to everything a student would as well as the extra Admin privileges for their courses that they lecture. Students and Lecturers interact with the two databases but only the Lecturer of the course is able to update the databases and post to them.    
