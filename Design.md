@@ -7,4 +7,4 @@ This is the UI design of the app and each activity within the app. Each screen h
 ![Design](https://user-images.githubusercontent.com/47978328/57071179-eb20a900-6cd9-11e9-8541-482faa80e836.jpg)
 
 (Sprint 4)
-
+![Design4](https://user-images.githubusercontent.com/47978328/58628090-28785680-82d9-11e9-9f56-966921fa4adf.jpeg)
